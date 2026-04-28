@@ -27,12 +27,7 @@ export default function App() {
 
   const incrementQuantity = (id) => {
     setItems((prev) => {
-      const copy = [...prev];
-      const target = copy.find((p) => p.id === id);
-      if (target) {
-        target.quantity += 1;
-      }
-      return copy;
+      prev + 1
     });
   };
 
